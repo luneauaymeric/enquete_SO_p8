@@ -178,3 +178,5 @@ Aire de rechere,hc_label,champ de recherche,False,simple_nominal,False,object,10
 Données traitées,hc_methodo_9,type de données produites,False,simple_nominal,False,object,109.0,,,Label donnés manuellement aux clusters des groupes de méthodes (n=9) identifiés par une classification hiérarchique ascendante après analyse en composantes multiple
 Données traitées,hc_methodo_8,type de données produites,False,simple_nominal,False,object,109.0,,,Label donnés manuellement aux clusters des groupes de méthodes (n=8) identifiés par une classification hiérarchique ascendante après analyse en composantes multiple
 Données traitées,hc_methodo_6,type de données produites,False,simple_nominal,False,object,109.0,,,Label donnés manuellement aux clusters des groupes de méthodes (n=6) identifiés par une classification hiérarchique ascendante après analyse en composantes multiple
+raison usage ia,Topic,ia use,False,nominal_multiple,False,float64,135.0,Raison d'utiliser l'ia,q35,recode les raisons de l'ia
+raison usage ia topic name,Topic_name,ia use,False,nominal_multiple,False,object,135.0,Raison d'utiliser l'ia,q35,recode les raisons de l'ia
